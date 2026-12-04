@@ -1,4 +1,4 @@
-##"Minimalist syntax. Maximum impact. Zero tolerance for bloat."
+⚡ Minimalist syntax. Maximum impact. Zero tolerance for bloat.
 ## 🌐 Socials:
 [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@Tanish Thakur) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:btech2026.tanisht@isu.ac.in) 
 
